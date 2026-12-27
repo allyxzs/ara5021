@@ -1,0 +1,33 @@
+{
+ "n": 5021,
+ "name": "Newspaper Strips Organizer",
+ "function": "newspaper strips organizer with cards, collections, records and shared responsibilities",
+ "palette": "#72efdd",
+ "layout": "panel",
+ "port": 50210,
+ "defaults": [
+  24.0,
+  6.0,
+  2.0,
+  10.0
+ ],
+ "result": [
+  18.0,
+  1.8,
+  24.0,
+  25.0
+ ],
+ "inputs": [
+  "Items to organize (comic strips)",
+  "Already organized",
+  "Organized per week",
+  "Weeks available"
+ ],
+ "outputs": [
+  "Still to organize",
+  "Needed per week",
+  "Projected organized",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"14\" y=\"42\" width=\"28\" height=\"36\" rx=\"4\" fill=\"none\" stroke=\"#72efdd\" stroke-width=\"5\"/><rect x=\"46\" y=\"42\" width=\"28\" height=\"36\" rx=\"4\" fill=\"#72efdd\" opacity=\"0.35\"/><rect x=\"78\" y=\"42\" width=\"28\" height=\"36\" rx=\"4\" fill=\"none\" stroke=\"#72efdd\" stroke-width=\"5\"/><path d=\"M20 32 q8-10 16 0\" fill=\"none\" stroke=\"#72efdd\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+}
